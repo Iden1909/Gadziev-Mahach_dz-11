@@ -1,0 +1,36 @@
+time,host,event_code,description,account,process,cmdline,logon_type,exit_status,process_name,is_machine_account
+2016-08-28 16:02:17,we8382srv,4624,An account was successfully logged on,we8382srv$,,,3.0,,,True
+2016-08-28 16:02:17,we8018srv,4703,Authorization Policy Change,we8018srv$,C:\Windows\System32\svchost.exe,,,,svchost.exe,True
+2016-08-28 16:02:17,we7075srv,4703,Authorization Policy Change,we7075srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,TiWorker.exe,True
+2016-08-28 16:02:17,we8460srv,4656,A handle to an object was requested,Lara.Culbreth,C:\Windows\System32\cleanmgr.exe,,,,cleanmgr.exe,False
+2016-08-28 16:02:17,we4404srv,4689,A process has exited,we4404srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-regmon.exe,,,0x1,splunk-regmon.exe,True
+2016-08-28 16:02:17,we8153srv,4689,A process has exited,we8153srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,,0x1,splunk-winprintmon.exe,True
+2016-08-28 16:02:17,we4837srv,4703,Authorization Policy Change,we4837srv$,C:\Windows\System32\svchost.exe,,,,svchost.exe,True
+2016-08-28 16:02:17,we5364srv,4689,A process has exited,we5364srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,,0x1,splunk-powershell.exe,True
+2016-08-28 16:02:17,we1159srv,4703,Authorization Policy Change,we1159srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,TiWorker.exe,True
+2016-08-28 16:02:17,we3134srv,4688,A new process has been created,we3134srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""",,,splunk-admon.exe,True
+2016-08-28 16:02:17,we8670srv,4703,Authorization Policy Change,we8670srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,TiWorker.exe,True
+2016-08-28 16:02:17,we6867srv,4689,A process has exited,we6867srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe,,,0x1,splunk-MonitorNoHandle.exe,True
+2016-08-28 16:02:17,we7887srv,4703,Authorization Policy Change,we7887srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,TiWorker.exe,True
+2016-08-28 16:02:18,we4664srv,4624,An account was successfully logged on,we4664srv$,,,3.0,,,True
+2016-08-28 16:02:18,we2813srv,4689,A process has exited,we2813srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,,,0x1,splunk-admon.exe,True
+2016-08-28 16:02:18,we6908srv,4689,A process has exited,we6908srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,,0x1,splunk-winprintmon.exe,True
+2016-08-28 16:02:18,we2419srv,4688,A new process has been created,we2419srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""",,,splunk-winprintmon.exe,True
+2016-08-28 16:02:18,we9390srv,4703,Authorization Policy Change,we9390srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,TiWorker.exe,True
+2016-08-28 16:02:18,we9054srv,4688,A new process has been created,we9054srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe"" --ps2",,,splunk-powershell.exe,True
+2016-08-28 16:02:19,we9390srv,4703,Authorization Policy Change,we9390srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,TiWorker.exe,True
+2016-08-28 16:02:19,we6406srv,4689,A process has exited,we6406srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,,0x1,splunk-powershell.exe,True
+2016-08-28 16:02:19,we8592srv,4688,A new process has been created,we8592srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""",,,splunk-admon.exe,True
+2016-08-28 16:02:19,we8229srv,4688,A new process has been created,we8229srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""",,,splunk-admon.exe,True
+2016-08-28 16:02:19,we7006srv,4688,A new process has been created,we7006srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""",,,splunk-winprintmon.exe,True
+2016-08-28 16:02:19,we5156srv,4689,A process has exited,we5156srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,,0x1,splunk-powershell.exe,True
+2016-08-28 16:02:20,we9028srv,4624,An account was successfully logged on,we9028srv$,,,3.0,,,True
+2016-08-28 16:02:20,we5878srv,4703,Authorization Policy Change,we5878srv$,C:\Windows\System32\svchost.exe,,,,svchost.exe,True
+2016-08-28 16:02:20,we3997srv,4703,Authorization Policy Change,we3997srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,TiWorker.exe,True
+2016-08-28 16:02:20,we5689srv,4688,A new process has been created,we5689srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe""",,,splunk-MonitorNoHandle.exe,True
+2016-08-28 16:02:20,we7127srv,4689,A process has exited,we7127srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,,0x1,splunk-powershell.exe,True
+2016-08-28 16:02:20,we1662srv,4703,Authorization Policy Change,we1662srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,TiWorker.exe,True
+2016-08-28 16:02:20,we3652srv,4688,A new process has been created,we3652srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""",,,splunk-winprintmon.exe,True
+2016-08-28 16:02:20,we9269srv,4703,Authorization Policy Change,we9269srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,TiWorker.exe,True
+2016-08-28 16:02:21,we1159srv,4689,A process has exited,we1159srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-regmon.exe,,,0x1,splunk-regmon.exe,True
+2016-08-28 16:02:21,we3436srv,4688,A new process has been created,we3436srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""",,,splunk-winprintmon.exe,True

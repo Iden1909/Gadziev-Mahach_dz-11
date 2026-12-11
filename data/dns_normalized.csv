@@ -1,0 +1,4 @@
+time,host,client_ip,query,qtype,rcode,tags
+2016-08-29 10:15:01,we3436srv.waynecorpinc.local,192.168.1.25,google.com,A,NOERROR,"dns,dns_query,wineventlog,botsv1"
+2016-08-29 10:17:12,wkstn01.waynecorpinc.local,192.168.1.77,ajd92jd9d.com,A,NOERROR,"dns,dns_query,suspicious,botsv1"
+2016-08-29 10:20:30,wkstn02.waynecorpinc.local,192.168.1.88,c2.maliciousdomain.com,A,NOERROR,"dns,dns_beaconing,suspicious,botsv1"
